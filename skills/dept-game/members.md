@@ -24,3 +24,4 @@
 | 5 영상 | pixel2motion | 같이 | 게임 로고를 움직이는 오프닝으로 |
 | 5 영상 | remotion-best-practices | 같이 | React 코드로 장면을 짜서 MP4로 (Remotion 공식, 저장소 라이선스 표시 없음). 설치: npx skills add remotion-dev/skills. 회사 규모가 크면 Remotion 유료 라이선스가 필요할 수 있어요 |
 | 2 만들기 | procedural-gen | 같이 | 맵·던전·지형·아이템 드롭을 시드로 자동 생성 (노이즈·랜덤 워크·셀룰러 오토마타·BSP·WFC). Apache-2.0. 같은 묶음에 게임 개발 스킬 79개: npx skills add gamedev-skills/awesome-gamedev-agent-skills |
+| 3 아트·소리 | pixel-rules.md (부서 안 참고 파일) | 같이 | 도트 게임이면 먼저 읽기: 캔버스 하나·정수 배 확대·팔레트 32~48색·빛 한 방향·프레임 애니메이션, 다 만든 뒤 스크린샷 검사 |
