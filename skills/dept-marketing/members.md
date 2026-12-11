@@ -11,3 +11,4 @@
 | 4 카피 | copywriting | 같이 | 헤드라인·본문·버튼 문구 |
 | 4 카피 | antialgorithm | 뒤에 | 뻔한 답 한 번 거르기 |
 | 마무리 | humanize-korean | 뒤에 | 사실·숫자는 그대로, 말투만 |
+| 필요할 때 | @strategy-duel (Claude Code 에이전트) | 같이 | 경쟁사·협상 상황을 게임 이론과 36계로 턴제 시뮬레이션. 참고용이고 실제 결정은 직접 |

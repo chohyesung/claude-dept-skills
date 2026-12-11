@@ -18,3 +18,5 @@
 | 4 구현 | /context7 (Claude Code 연결) | 같이 | 라이브러리 최신 문서 확인. 설치: claude mcp add context7 -- npx -y @upstash/context7-mcp, 요청 끝에 use context7 |
 | 6 직접 확인 | /playwright (Claude Code 연결) | 같이 | 브라우저를 직접 열어 눌러 보며 확인 (Microsoft, Apache-2.0). 설치: claude mcp add playwright npx @playwright/mcp@latest 또는 /plugin install playwright@claude-plugins-official |
 | 2 설계 | /egm (Claude Code 플러그인) | 뒤에 | 설계서를 대화 맥락 없는 새 검토자들이 읽기 전용으로 다시 검토해 빠진 점 찾기 (Google, Apache-2.0). 설치: claude plugin marketplace add google/elephant-goldfish-model → claude plugin install egm@egm. 토큰이 평소보다 많이 들어요 |
+| 7 완료 검증 | @code-reviewer (Claude Code 에이전트) | 앞에 | 바뀐 코드를 따로 떨어진 검토자가 맞는지·보안·고치기 쉬운지·성능 순으로 리뷰. 막는 문제/고칠 것/사소한 것으로 나눠요. 채팅에서는 이 기준으로 직접 리뷰 |
+| 7 완료 검증 | @reality-checker (Claude Code 에이전트) | 같이 | '다 됐어요' 전에 기본값 '아직 멀었음'으로 두고 화면 캡처·실행 결과 증거를 요구. 출시 전에 써요 |

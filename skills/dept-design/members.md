@@ -20,3 +20,4 @@
 | 필요할 때 | ai-seo | 같이 | 포트폴리오가 AI 답변에 인용되게 구조 잡기 |
 | 필요할 때 | schema | 같이 | 작품 정보를 검색 결과에 표시 |
 | 마무리 | /playwright (Claude Code 연결) | 뒤에 | 완성 화면을 브라우저로 열어 깨진 곳·모바일 화면 확인 (Microsoft, Apache-2.0) |
+| 마무리 | @accessibility-auditor (Claude Code 에이전트) | 같이 | 웹·앱 화면의 접근성(WCAG 2.2 AA) 점검: 키보드만으로 쓸 수 있는지, 색 대비, 버튼 이름. 스크린 리더 확인은 직접 |
