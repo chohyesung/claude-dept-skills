@@ -23,3 +23,5 @@
 | 2 소재 | marketing-ideas | 같이 | 아이디어가 막힐 때 |
 | 5 말투 | copy-editing | 같이 | 있는 글 다듬기 |
 | 4 만들기 | antialgorithm | 뒤에 | 뻔한 첫 답 피하기 |
+| 4 만들기 | video | 같이 | 릴스 영상을 어떤 방식(AI 생성·코드·편집)으로 만들지 고르기 |
+| 3 계획 | pillar-content-architecture | 같이 | 블로그를 큰 주제 글 하나와 딸린 글들로 묶어 설계 |

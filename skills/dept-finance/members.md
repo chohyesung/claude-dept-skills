@@ -10,3 +10,5 @@
 | 1 숫자 모으기 | financial-statements | 같이 | 정식 재무제표가 필요할 때 |
 | 3 가치 평가 | comps-analysis | 같이 | 비교할 회사가 있을 때 |
 | 4 가정 공격 | court | 같이 | 낙관적인 가정 걸러내기 |
+| 3 가치 평가 | lbo-model | 같이 | 빚을 끼고 회사를 사는(LBO) 모델이 필요할 때 |
+| 필요할 때 | /finance-skills (Claude Code 플러그인) | 같이 | 투자·자산관리·규정 스킬 81개. /plugin marketplace add JoelLewis/finance_skills → /plugin install core@finance-skills |

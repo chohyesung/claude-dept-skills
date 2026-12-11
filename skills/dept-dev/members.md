@@ -15,3 +15,4 @@
 | 4 구현 | /ponytail (Claude Code 플러그인) | 같이 | 필요한 만큼만 코드 짜기. /plugin marketplace add DietrichGebert/ponytail → /plugin install ponytail@ponytail, 강도는 /ponytail lite·full·ultra |
 | 한도 끝났을 때 | /codex (Claude Code 플러그인) | 대신 | 챗GPT 계정(무료도 됨)으로 하던 대화를 Codex로 넘기기: /codex:transfer → 같은 폴더 터미널에서 codex resume. 설치: /plugin marketplace add openai/codex-plugin-cc → /plugin install codex@openai-codex → /codex:setup |
 | 한도 끝났을 때 | /free-claude-code (Claude Code) | 대신 | 화면은 Claude Code 그대로, 답하는 모델만 무료로 바꾸기. NVIDIA NIM 무료 키 필요. github.com/Alishahryar1/free-claude-code README대로 |
+| 4 구현 | /context7 (Claude Code 연결) | 같이 | 라이브러리 최신 문서 확인. 설치: claude mcp add context7 -- npx -y @upstash/context7-mcp, 요청 끝에 use context7 |

@@ -12,3 +12,9 @@
 | 6 보고 | status-report | 같이 | 주간 한 장 보고 |
 | 7 인계 | handoff | 같이 | 대화가 길어지면 정리 |
 | 필요할 때 | find-skills | 같이 | 필요한 스킬 찾기 |
+| 1 적기 | sop-builder | 같이 | 담당(RACI)·승인 단계까지 있는 절차서 |
+| 4 런북 | launch-runbook | 같이 | 웹 출시 당일 점검·도메인 전환·되돌리기 |
+| 4 런북 | incident-postmortem | 뒤에 | 장애 뒤 누구 탓 없이 원인·재발 방지 정리 |
+| 필요할 때 | business-case-builder | 같이 | 비용·효과·ROI로 해도 될지 판단 |
+| 6 보고 | internal-comms | 같이 | 사내 공지·주간 소식 형식으로 쓰기 |
+| 6 보고 | sql-queries | 앞에 | 데이터베이스에서 보고용 숫자 뽑기 |

@@ -10,3 +10,6 @@
 | 2 검토 | review-contract | 같이 | 조항별로 깊게 볼 때 |
 | 3 위험 | legal-risk-assessment | 같이 | 가능성 × 피해 크기 표 |
 | 5 앱 출시 | /vibelegal (Claude Code) | 같이 | 앱 출시 법률 함정 7가지 |
+| 2 검토 | contract-redline | 같이 | 시장 기준과 비교해 수정안(레드라인)까지. evolsb/claude-legal-skill, 이름이 겹쳐 contract-redline으로 바꿈 |
+| 4 규정 | compliance | 같이 | 개인정보(GDPR·CCPA), 처리 위탁 계약, 열람·삭제 요청 |
+| 필요할 때 | /ai-legal-claude (Claude Code) | 같이 | 계약 검토·위험·NDA 작성 등 14개, 에이전트 5개 동시. git clone https://github.com/zubair-trabzada/ai-legal-claude 후 README대로. 라이선스 없음 |
