@@ -19,3 +19,4 @@
 | 마무리 | impeccable | 뒤에 | polish로 한 번 더 (Claude Code) |
 | 필요할 때 | ai-seo | 같이 | 포트폴리오가 AI 답변에 인용되게 구조 잡기 |
 | 필요할 때 | schema | 같이 | 작품 정보를 검색 결과에 표시 |
+| 마무리 | /playwright (Claude Code 연결) | 뒤에 | 완성 화면을 브라우저로 열어 깨진 곳·모바일 화면 확인 (Microsoft, Apache-2.0) |
