@@ -18,4 +18,4 @@
 | 필요할 때 | business-case-builder | 같이 | 비용·효과·ROI로 해도 될지 판단 |
 | 6 보고 | internal-comms | 같이 | 사내 공지·주간 소식 형식으로 쓰기 |
 | 6 보고 | sql-queries | 앞에 | 데이터베이스에서 보고용 숫자 뽑기 |
-| 6 보고 | @meeting-notes-specialist (Claude Code 에이전트) | 앞에 | 회의 녹음 받아쓰기·메모를 날짜·참석자 / 결정 / 할 일(담당·기한) / 남은 질문 네 칸으로. 없는 내용은 지어내지 않아요 |
+| 6 보고 | meeting-notes | 앞에 | 회의 메모를 날짜·참석자 / 결정 / 할 일(담당·기한) / 남은 질문으로. 없는 내용은 안 지어내요. Claude Code면 meeting-notes-specialist 에이전트에게 맡겨요 |
