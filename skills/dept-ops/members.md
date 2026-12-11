@@ -10,7 +10,7 @@
 | 3 자동화 | n8n-skills | 같이 | n8n 흐름 설계 (실행은 사용자) |
 | 5 위험 | risk-assessment | 같이 | 실패 지점과 대비책 |
 | 6 보고 | status-report | 같이 | 주간 한 장 보고 |
-| 7 인계 | handoff | 같이 | 대화가 길어지면 정리 |
+| 7 인계 | handoff | 같이 | 대화가 길어지면 정리. 사용자가 /handoff 로 직접 불러요 |
 | 필요할 때 | find-skills | 같이 | 필요한 스킬 찾기 |
 | 1 적기 | sop-builder | 같이 | 담당(RACI)·승인 단계까지 있는 절차서 |
 | 4 런북 | launch-runbook | 같이 | 웹 출시 당일 점검·도메인 전환·되돌리기 |

@@ -6,10 +6,10 @@
 
 | 단계 | 스킬 | 어떻게 | 메모 |
 |---|---|---|---|
-| 1 요구사항 | grill-me | 같이 | 만들 것을 질문으로 좁히기 |
+| 1 요구사항 | grilling | 같이 | 만들 것을 질문으로 좁히기 (grill-me는 사용자가 직접 부를 때만 돼서 이걸 써요) |
 | 4 구현 | karpathy-guidelines | 같이 | 필요한 곳만 고치고 요청에 없는 기능은 넣지 않기 |
 | 8 보안 | security-audit | 같이 | 로그인·결제·개인정보가 있을 때, 내 코드에만 |
-| 10 인계 | handoff | 같이 | 대화가 길어지면 결정 사항과 다음 할 일 정리 |
+| 10 인계 | handoff | 같이 | 대화가 길어지면 결정 사항과 다음 할 일 정리. 사용자가 /handoff 로 직접 불러요 |
 | 맨 앞 | /rtk (Claude Code 프로그램) | 같이 | 긴 명령 결과를 줄여 넘겨 입력 토큰 60~90% 절약. 한 번만 설치: winget install rtk-ai.rtk → rtk init -g → Claude Code 다시 켜기 |
 | 맨 앞 | /serena (Claude Code 연결) | 같이 | 코드 전체 대신 필요한 부분만 찾아 읽기. 설치는 Claude Code에 "https://github.com/oraios/serena 를 설치하고 연결해 줘" |
 | 4 구현 | /ponytail (Claude Code 플러그인) | 같이 | 필요한 만큼만 코드 짜기. /plugin marketplace add DietrichGebert/ponytail → /plugin install ponytail@ponytail, 강도는 /ponytail lite·full·ultra |

@@ -1,6 +1,6 @@
 ---
 name: dept-dev
-description: 개발 부서. 앱·웹 기능을 만들 때 요구사항 캐묻기 → 설계 → 계획서 → 구현 → 디버깅 → 직접 확인 → 완료 검증 → 보안 점검 → 인계까지 순서대로 진행하고, 단계마다 맞는 스킬(grill-me, brainstorming, writing-plans, executing-plans, karpathy-guidelines, systematic-debugging, verification-before-completion, security-audit, handoff, mcp-builder, skill-creator)을 골라 쓴다. "개발 부서", "기능 만들어", "앱 만들어", "버그 고쳐", "출시 전 점검" 같은 요청에 쓴다.
+description: 개발 부서. 앱·웹 기능을 만들 때 요구사항 캐묻기 → 설계 → 계획서 → 구현 → 디버깅 → 직접 확인 → 완료 검증 → 보안 점검 → 인계까지 순서대로 진행하고, 단계마다 맞는 스킬(grilling, brainstorming, writing-plans, executing-plans, karpathy-guidelines, systematic-debugging, verification-before-completion, security-audit, handoff, mcp-builder, skill-creator)을 골라 쓴다. "개발 부서", "기능 만들어", "앱 만들어", "버그 고쳐", "출시 전 점검" 같은 요청에 쓴다.
 ---
 
 # 개발 부서
@@ -11,7 +11,7 @@ description: 개발 부서. 앱·웹 기능을 만들 때 요구사항 캐묻기
 
 | 역할 | 스킬 | 출처 |
 |---|---|---|
-| 요구사항 캐묻기 | grill-me | 자료실 추가 |
+| 요구사항 캐묻기 | grilling | 자료실 추가 |
 | 설계 | brainstorming (Superpowers) | 게시물 |
 | 계획서 | writing-plans (Superpowers) | 게시물 |
 | 구현 | executing-plans (Superpowers) + karpathy-guidelines | 게시물 + 자료실 추가 |
@@ -24,7 +24,7 @@ description: 개발 부서. 앱·웹 기능을 만들 때 요구사항 캐묻기
 
 ## 일하는 순서
 
-1. **grill-me**: 만들 것을 한 문단으로 받은 뒤, 애매한 곳(누가 쓰는지, 꼭 필요한 기능, 빼도 되는 기능, 완료 기준)을 질문으로 좁혀요.
+1. **grilling**: 만들 것을 한 문단으로 받은 뒤, 애매한 곳(누가 쓰는지, 꼭 필요한 기능, 빼도 되는 기능, 완료 기준)을 질문으로 좁혀요.
 2. **brainstorming**: 방법 2~3개를 비교하고 하나로 정해 짧은 설계로 적어요. 사용자 확인을 받아요.
 3. **writing-plans**: 설계를 작은 단계로 나눈 계획서를 써요. 단계마다 확인 방법을 붙여요.
 4. **executing-plans + karpathy-guidelines**: 한 단계씩 구현해요. 필요한 곳만 고치고, 요청에 없는 기능은 넣지 않아요. 라이브러리 사용법은 Context7가 연결돼 있으면 최신 문서로 확인해요.
@@ -33,7 +33,7 @@ description: 개발 부서. 앱·웹 기능을 만들 때 요구사항 캐묻기
 7. **verification-before-completion**: "다 됐어요"라고 하기 전에 실제로 실행한 결과를 보여 줘요. 확인 못 한 건 확인 못 했다고 적어요.
 8. **security-audit**: 로그인·결제·개인정보가 있으면 출시 전에 돌려요. 내 코드에만 써요.
 9. 출시 전이면 **법무 부서(dept-legal)**로 넘겨 약관·개인정보·앱 출시 점검을 받아요.
-10. **handoff**: 대화가 길어지면 결정 사항과 다음 할 일을 문서 한 장으로 남겨요.
+10. **handoff**: 대화가 길어지면 결정 사항과 다음 할 일을 문서 한 장으로 남겨요. handoff는 사용자가 직접 부르는 스킬이라, "/handoff 를 입력해 주세요"라고 안내해요.
 
 반복하는 작업이 보이면 **skill-creator**로 스킬을 만들고, 외부 서비스와 연결이 필요하면 **mcp-builder**로 연결 서버를 설계해요.
 

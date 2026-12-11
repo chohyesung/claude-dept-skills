@@ -6,7 +6,7 @@
 
 | 단계 | 스킬 | 어떻게 | 메모 |
 |---|---|---|---|
-| 1 기획 | grill-me | 같이 | 기획이 또렷해질 때까지 질문 |
+| 1 기획 | grilling | 같이 | 기획이 또렷해질 때까지 질문 |
 | 2 만들기 | threejs-fundamentals | 같이 | 3D 웹 게임일 때. 더 필요하면 threejs-skills 폴더의 12개 (조명·재질·성능 등) |
 | 3 아트·소리 | real-sfx | 같이 | 내 효과음 폴더 소리를 영상 프레임에 맞춰 넣기 |
 | 5 영상 | /ffmpeg-skill (Claude Code) | 뒤에 | 플레이 녹화 자르기·자막 굽기. 설치: npx ffmpeg-skill |
