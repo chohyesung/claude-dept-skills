@@ -20,3 +20,4 @@
 | 2 설계 | /egm (Claude Code 플러그인) | 뒤에 | 설계서를 대화 맥락 없는 새 검토자들이 읽기 전용으로 다시 검토해 빠진 점 찾기 (Google, Apache-2.0). 설치: claude plugin marketplace add google/elephant-goldfish-model → claude plugin install egm@egm. 토큰이 평소보다 많이 들어요 |
 | 7 완료 검증 | code-reviewer | 앞에 | 바뀐 코드를 맞는지·보안·고치기 쉬운지·성능 순으로 리뷰. 막는 문제/고칠 것/사소한 것으로. Claude Code면 같은 이름 에이전트에게 맡겨 맥락 없이 보게 해요 |
 | 7 완료 검증 | reality-checker | 같이 | '다 됐어요' 전에 기본값 '아직 멀었음'으로 두고 화면 캡처·실행 결과 증거로 판정. 출시 전에. Claude Code면 같은 이름 에이전트에게 맡겨요 |
+| 4 구현 | /modern-web-guidance (Claude Code 플러그인) | 같이 | 웹 화면·CSS·브라우저 JS를 짤 때 최신 웹 표준 가이드를 먼저 찾아봐요 (Google Chrome, Apache-2.0). 설치: claude plugin install modern-web-guidance@claude-plugins-official |

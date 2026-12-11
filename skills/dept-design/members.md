@@ -21,3 +21,9 @@
 | 필요할 때 | schema | 같이 | 작품 정보를 검색 결과에 표시 |
 | 마무리 | /playwright (Claude Code 연결) | 뒤에 | 완성 화면을 브라우저로 열어 깨진 곳·모바일 화면 확인 (Microsoft, Apache-2.0) |
 | 마무리 | accessibility-auditor | 같이 | 웹·앱 화면 접근성(WCAG 2.2 AA): 키보드만으로 쓸 수 있는지, 색 대비, 버튼 이름. 스크린 리더 확인은 직접. Claude Code면 같은 이름 에이전트에게 맡겨요 |
+| 1 규칙 | extract-design-system | 앞에 | 마음에 드는 공개 사이트 주소를 주면 색·글꼴·간격·모서리·그림자를 디자인 토큰 파일로 뽑아 출발점으로 써요 (MIT). Claude Code 전용: npx로 크롬을 받아 실행해요 |
+| 1 규칙 | design-md (참고 자료) | 같이 | Stripe·Linear·Apple 등 유명 사이트의 디자인 규칙 파일(DESIGN.md)을 getdesign.md에서 받아 같이 주면 그 규칙을 기준으로 해요 (VoltAgent/awesome-design-md, MIT). 스킬이 아니라 파일이에요 |
+| 2 방향 | oil-ui | 같이 | 서로 다른 방향 3개를 한 화면에 나란히 비교하는 HTML을 만들어 고르게 해요. 다 만든 화면은 캡처로 시각 위계를 다듬어요 (MIT). 비교 페이지 생성은 Python 3.10 이상 |
+| 3 만들기 | html-wireframe | 앞에 | 색 없이 정보 순서·메뉴·흐름만 보는 와이어프레임 HTML로 구조부터 확인해요 (Effective HTML, MIT). 이름을 불러야 작동해요 |
+| 3 만들기 | html-prototype | 같이 | 와이어프레임 다음, 실제처럼 눌러 보는 시안 HTML (Effective HTML, MIT). 이름을 불러야 작동해요 |
+| 3 만들기 | /modern-web-guidance (Claude Code 플러그인) | 같이 | 웹 화면 코드를 짜기 전에 최신 웹 표준(모달·다크 모드·스크롤 애니메이션·이미지 최적화·접근성)을 찾아보고 옛날 방식 코드를 줄여요 (Google Chrome, Apache-2.0). 설치: claude plugin install modern-web-guidance@claude-plugins-official |
