@@ -23,3 +23,4 @@
 | 5 영상 | real-sound | 같이 | 트레일러에 실제 녹음으로 사운드트랙 만들기 |
 | 5 영상 | pixel2motion | 같이 | 게임 로고를 움직이는 오프닝으로 |
 | 5 영상 | remotion-best-practices | 같이 | React 코드로 장면을 짜서 MP4로 (Remotion 공식, 저장소 라이선스 표시 없음). 설치: npx skills add remotion-dev/skills. 회사 규모가 크면 Remotion 유료 라이선스가 필요할 수 있어요 |
+| 2 만들기 | procedural-gen | 같이 | 맵·던전·지형·아이템 드롭을 시드로 자동 생성 (노이즈·랜덤 워크·셀룰러 오토마타·BSP·WFC). Apache-2.0. 같은 묶음에 게임 개발 스킬 79개: npx skills add gamedev-skills/awesome-gamedev-agent-skills |
